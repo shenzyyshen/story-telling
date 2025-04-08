@@ -1,0 +1,7 @@
+wikipedia
+openai
+emoji
+python-dotenv
+#install #
+#pip install -r requirements.txt
+#change name of file
